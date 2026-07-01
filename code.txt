@@ -1,0 +1,96 @@
+=========================================================================================
+                                     GOLDENPICK.COM
+                               (Florida Home Services)
+=========================================================================================
+
+[------------------ 1. STICKY TOP NAVIGATION BAR (Always Visible) ------------------]
+[ GOLDENPICK LOGO (Home) ]  [ services \/ ]  [ areas \/ ]  [ about us ]  [ blog ] 
+                                          
+[ (Icon) CALL (800) 555-0199 ] [ (Icon) BOOK ONLINE ]
+-----------------------------------------------------------------------------------------
+
+[---------------------------- 2. HERO / ABOVE THE FOLD ----------------------------]
+|                                                                                       |
+|     (Headline) YOUR TRUSTED FLORIDA PARTNER FOR A SECURE & CLEAN HOME.                |
+|                                                                                       |
+|     (Subheadline) Certified technicians. 24/7 emergency response.                     |
+|                   Locksmith, Garage Doors, Windows & Cleaning.                        |
+|                                                                                       |
+|     [------------------------- Lead Capture Widget -------------------------]         |
+|     |                                                                       |         |
+|     |  STEP 1: WHERE DO YOU NEED US?  [ Enter Florida Zip Code ] [ CHECK ]  |         |
+|     |                                                                       |         |
+|     |  STEP 2: WHAT DO YOU NEED?     (Icon) [ LOCKSMITH ] (Icon) [ GARAGE ] |         |
+|     |                                (Icon) [ DOORS/WIN] (Icon) [ CLEANING ] |         |
+|     |                                                                       |         |
+|     [-----------------------------------------------------------------------]         |
+|                                                                                       |
+|      (Emergency Text) *EMERGENCY? On-site in 30 minutes! Call (800) 555-0199*        |
+|                                                                                       |
+[-------------------------------------------------------------------------------------]
+
+[----------------------------- 3. TRUST & AUTHORITY BAR ----------------------------]
+[ (Icon) 10+ Years in FL ]  [ (Icon) licensed & insured ]  [ (Icon) 500+ 5-STAR REVIEWS ]
+-----------------------------------------------------------------------------------------
+
+[------------------------------ 4. THE SERVICE SELECTOR -----------------------------]
+|  (Headline) HOW CAN GOLDENPICK HELP YOU TODAY?                                      |
+|                                                                                     |
+|  [------- Locksmith --------]   [----- Garage Doors ------]                         |
+|  | (High-quality image of   |   | (High-quality image of  |                         |
+|  | a technician rekeying)   |   | a technician installing)|                         |
+|  |                          |   |                         |                         |
+|  | * 24/7 Emergency Lockout |   | * Spring & Cable Repair |                         |
+|  | * Rekeying & Lock Install|   | * Opener Installation   |                         |
+|  | * Smart Lock Setup      |   | * New Door Installation |                         |
+|  |                          |   |                         |                         |
+|  | [CALL EMERGENCY SERVICE] |   | [SCHEDULE REPAIR/INSTALL]|                         |
+|  [--------------------------]   [-------------------------]                         |
+|                                                                                     |
+|  [----- Doors/Windows ------]   [--- Cleaning Services ---]                         |
+|  | (High-quality image of   |   | (High-quality image of  |                         |
+|  | an impact window)        |   | a spotless living room) |                         |
+|  |                          |   |                         |                         |
+|  | * Impact Window Install |   | * Recurring Maid Service|                         |
+|  | * Window & Door Repair   |   | * Deep Cleaning         |                         |
+|  | * Glass Replacement      |   | * Move-In/Out Cleaning  |                         |
+|  |                          |   |                         |                         |
+|  | [GET FREE ESTIMATE]      |   | [BOOK ONLINE INSTANTLY] |                         |
+|  [--------------------------]   [-------------------------]                         |
+-----------------------------------------------------------------------------------------
+
+[----------------------------- 5. FLORIDA LOCATION FOCUS ----------------------------]
+|  (Headline) SERVING COMMUNTIES ACROSS FLORIDA.                                      |
+|                                                                                     |
+|  (Map of Florida with service hotspots marked)                                      |
+|                                                                                     |
+|  We provide fast, reliable service throughout:                                      |
+|  [MIAMI-DADE]  [BROWARD COUNTY]  [ORLANDO METRO] [TAMPA BAY]  [PALM BEACH] [More ->]|
+-----------------------------------------------------------------------------------------
+
+[------------------------------ 6. SOCIAL PROOF / REVIEWS ---------------------------]
+|  (Headline) WHAT YOUR NEIGHBORS IN FLORIDA ARE SAYING.                              |
+|                                                                                     |
+|  [ Review Card 1 (5 Stars) ]  [ Review Card 2 (5 Stars) ]  [ Review Card 3 (5 Stars) ] |
+|  | "Goldenpick replaced my  |  | "Got locked out of my  |  | "Our impact windows     | |
+|  | garage springs same-day. |  | house in Miami at 2 AM.|  | look great! Ready for   | |
+|  | Fast & professional."    |  | The locksmith was there|  | hurricane season."      | |
+|  | - Mike S., Tampa        |  | in 20 minutes!"        |  | - Sarah J., Fort Laud.  | |
+|  |                          |  | - Dave R., Miami       |  |                         | |
+|  [--------------------------]  [------------------------]  [-------------------------] |
+|                                                                                     |
+|  (Source logos: Google Reviews | Yelp | Angie's List | HomeAdvisor Verified)        |
+-----------------------------------------------------------------------------------------
+
+[------------------------------------ 7. FOOTER ------------------------------------]
+|  [ GOLDENPICK LOGO ]         (Columns of Links)                                      |
+|                             - Locksmith               - Our Story                  |
+|  (Icon) 24/7 Phone Line:    - Garage Doors            - Blog/FL Home Tips          |
+|  (800) 555-0199             - Doors & Windows         - Careers                    |
+|                             - Cleaning Services       - Contact Us                 |
+|  (Social Media Icons)                                                              |
+|  [FB] [IG] [LI]             - Service Areas           - License Info               |
+|                             - Privacy Policy          - Terms of Service           |
+|                                                                                     |
+|  (Bottom Copyright) © 2024 Goldenpick Florida Home Services. All rights reserved.   |
+=========================================================================================
